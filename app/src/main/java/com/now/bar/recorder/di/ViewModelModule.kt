@@ -1,6 +1,6 @@
-package com.island.recorder.di
+package com.now.bar.recorder.di
 
-import com.island.recorder.ui.page.settings.SettingsViewModel
+import com.now.bar.recorder.ui.page.settings.SettingsViewModel
 import org.koin.core.module.dsl.viewModelOf
 import org.koin.dsl.module
 

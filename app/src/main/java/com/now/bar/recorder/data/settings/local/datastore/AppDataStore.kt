@@ -1,4 +1,4 @@
-package com.island.recorder.data.settings.local.datastore
+package com.now.bar.recorder.data.settings.local.datastore
 
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.*

@@ -1,15 +1,15 @@
-package com.island.recorder.framework.privileged.provider
+package com.now.bar.recorder.framework.privileged.provider
 
 import android.app.AppOpsManager
 import android.content.Context
 import android.os.SystemProperties
-import com.island.recorder.domain.settings.repository.AppSettingsRepository
-import com.island.recorder.framework.privileged.Authorizer
-import com.island.recorder.framework.privileged.DeviceCapability
-import com.island.recorder.framework.privileged.RootMode
-import com.island.recorder.framework.privileged.ShizukuMode
-import com.island.recorder.framework.privileged.core.execution.dispatcher.runDirectPrivilegedOrNull
-import com.island.recorder.framework.privileged.core.execution.runtime.PrivilegedOperations
+import com.now.bar.recorder.domain.settings.repository.AppSettingsRepository
+import com.now.bar.recorder.framework.privileged.Authorizer
+import com.now.bar.recorder.framework.privileged.DeviceCapability
+import com.now.bar.recorder.framework.privileged.RootMode
+import com.now.bar.recorder.framework.privileged.ShizukuMode
+import com.now.bar.recorder.framework.privileged.core.execution.dispatcher.runDirectPrivilegedOrNull
+import com.now.bar.recorder.framework.privileged.core.execution.runtime.PrivilegedOperations
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow

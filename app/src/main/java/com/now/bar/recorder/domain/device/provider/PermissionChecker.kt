@@ -1,6 +1,6 @@
-package com.island.recorder.domain.device.provider
+package com.now.bar.recorder.domain.device.provider
 
-import com.island.recorder.domain.device.model.PermissionType
+import com.now.bar.recorder.domain.device.model.PermissionType
 
 interface PermissionChecker {
     fun hasPermission(type: PermissionType): Boolean

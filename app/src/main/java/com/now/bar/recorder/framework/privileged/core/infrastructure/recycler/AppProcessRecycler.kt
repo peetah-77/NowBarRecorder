@@ -1,11 +1,11 @@
-package com.island.recorder.framework.privileged.core.infrastructure.recycler
+package com.now.bar.recorder.framework.privileged.core.infrastructure.recycler
 
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.Recycler
-import com.island.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
-import com.island.recorder.framework.privileged.core.infrastructure.process.SHELL_COMMAND_PLACEHOLDER
-import com.island.recorder.framework.privileged.core.infrastructure.process.SHELL_ROOT
-import com.island.recorder.framework.privileged.core.infrastructure.process.SHELL_SYSTEM
-import com.island.recorder.framework.privileged.core.infrastructure.process.ShellCommand
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.Recycler
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.SHELL_COMMAND_PLACEHOLDER
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.SHELL_ROOT
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.SHELL_SYSTEM
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.ShellCommand
 import com.rosan.app_process.AppProcess
 import java.io.PrintWriter
 

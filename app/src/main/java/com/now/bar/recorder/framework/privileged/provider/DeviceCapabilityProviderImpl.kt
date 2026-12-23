@@ -1,10 +1,10 @@
-package com.island.recorder.framework.privileged.provider
+package com.now.bar.recorder.framework.privileged.provider
 
 import android.content.pm.PackageManager
-import com.island.recorder.framework.privileged.DeviceCapability
-import com.island.recorder.framework.privileged.Authorizer
-import com.island.recorder.framework.privileged.RootMode
-import com.island.recorder.framework.privileged.ShizukuMode
+import com.now.bar.recorder.framework.privileged.DeviceCapability
+import com.now.bar.recorder.framework.privileged.Authorizer
+import com.now.bar.recorder.framework.privileged.RootMode
+import com.now.bar.recorder.framework.privileged.ShizukuMode
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

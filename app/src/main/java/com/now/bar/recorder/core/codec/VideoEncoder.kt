@@ -1,4 +1,4 @@
-package com.island.recorder.core.codec
+package com.now.bar.recorder.core.codec
 
 import android.media.MediaCodec
 import android.media.MediaCodecInfo

@@ -1,4 +1,4 @@
-package com.island.recorder.framework.storage
+package com.now.bar.recorder.framework.storage
 
 import android.content.ContentResolver
 import android.content.ContentValues
@@ -7,9 +7,9 @@ import android.content.Intent
 import android.net.Uri
 import android.provider.DocumentsContract
 import android.provider.MediaStore
-import com.island.recorder.domain.recording.model.RecordingOutput
-import com.island.recorder.domain.recording.provider.RecordingStorageProvider
-import com.island.recorder.domain.settings.repository.AppSettingsRepository
+import com.now.bar.recorder.domain.recording.model.RecordingOutput
+import com.now.bar.recorder.domain.recording.provider.RecordingStorageProvider
+import com.now.bar.recorder.domain.settings.repository.AppSettingsRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext

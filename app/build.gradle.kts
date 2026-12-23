@@ -39,10 +39,10 @@ val hasEnvSigningConfig = listOf(
 ).all { !it.isNullOrBlank() }
 
 android {
-    namespace = "com.island.recorder"
+    namespace = "com.now.bar.recorder"
 
     defaultConfig {
-        applicationId = "com.island.recorder"
+        applicationId = "com.now.bar.recorder"
 
         // Version control retrieved from git, with a build-plugin fallback when git is unavailable.
         versionCode = project.getGitCommitCount()

@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.infrastructure.process
+package com.now.bar.recorder.framework.privileged.core.infrastructure.process
 
 data class ShellCommand(val parts: List<String>) {
     init {

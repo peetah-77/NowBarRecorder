@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.infrastructure.lifecycle
+package com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle
 
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

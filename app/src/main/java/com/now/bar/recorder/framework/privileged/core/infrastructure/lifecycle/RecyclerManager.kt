@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.infrastructure.lifecycle
+package com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle
 
 import java.io.Closeable
 import java.util.concurrent.ConcurrentHashMap

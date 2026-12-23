@@ -1,4 +1,4 @@
-package com.island.recorder.framework.notification
+package com.now.bar.recorder.framework.notification
 
 import android.Manifest
 import android.app.NotificationChannel
@@ -17,8 +17,8 @@ import android.os.Build
 import android.provider.MediaStore
 import androidx.core.app.NotificationCompat
 import androidx.core.content.ContextCompat
-import com.island.recorder.R
-import com.island.recorder.domain.recording.model.RecordingOutput
+import com.now.bar.recorder.R
+import com.now.bar.recorder.domain.recording.model.RecordingOutput
 import timber.log.Timber
 import kotlin.math.roundToInt
 
@@ -235,10 +235,10 @@ class RecordingSavedNotificationManager(
     }
 
     companion object {
-        const val ACTION_DELETE_RECORDING = "com.island.recorder.action.DELETE_RECORDING"
-        const val EXTRA_URI = "com.island.recorder.extra.URI"
-        const val EXTRA_IS_DOCUMENT_URI = "com.island.recorder.extra.IS_DOCUMENT_URI"
-        const val EXTRA_NOTIFICATION_ID = "com.island.recorder.extra.NOTIFICATION_ID"
+        const val ACTION_DELETE_RECORDING = "com.now.bar.recorder.action.DELETE_RECORDING"
+        const val EXTRA_URI = "com.now.bar.recorder.extra.URI"
+        const val EXTRA_IS_DOCUMENT_URI = "com.now.bar.recorder.extra.IS_DOCUMENT_URI"
+        const val EXTRA_NOTIFICATION_ID = "com.now.bar.recorder.extra.NOTIFICATION_ID"
         const val SAVED_NOTIFICATION_ID = 111
 
         private const val CHANNEL_ID = "recording_saved_high_channel"

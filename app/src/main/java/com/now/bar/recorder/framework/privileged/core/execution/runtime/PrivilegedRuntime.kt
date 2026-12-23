@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.execution.runtime
+package com.now.bar.recorder.framework.privileged.core.execution.runtime
 
 import android.annotation.SuppressLint
 import android.app.AppOpsManager
@@ -8,11 +8,11 @@ import android.net.IConnectivityManager
 import android.os.IBinder
 import android.os.ServiceManager
 import android.view.IWindowManager
-import com.island.recorder.core.reflection.ReflectionProvider
-import com.island.recorder.framework.privileged.core.context.hook.ShizukuHook
-import com.island.recorder.framework.privileged.core.context.hook.resolveSettingsBinder
-import com.island.recorder.framework.privileged.core.context.wrapper.ShizukuContext
-import com.island.recorder.framework.privileged.core.context.wrapper.SystemContext
+import com.now.bar.recorder.core.reflection.ReflectionProvider
+import com.now.bar.recorder.framework.privileged.core.context.hook.ShizukuHook
+import com.now.bar.recorder.framework.privileged.core.context.hook.resolveSettingsBinder
+import com.now.bar.recorder.framework.privileged.core.context.wrapper.ShizukuContext
+import com.now.bar.recorder.framework.privileged.core.context.wrapper.SystemContext
 import timber.log.Timber
 
 private const val TAG = "PrivilegedRuntime"

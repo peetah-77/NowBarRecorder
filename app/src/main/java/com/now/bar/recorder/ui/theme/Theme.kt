@@ -1,4 +1,4 @@
-package com.island.recorder.ui.theme
+package com.now.bar.recorder.ui.theme
 
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.LocalActivity

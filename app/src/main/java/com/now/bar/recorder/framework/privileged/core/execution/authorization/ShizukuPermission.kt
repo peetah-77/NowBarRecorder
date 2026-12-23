@@ -1,7 +1,7 @@
-package com.island.recorder.framework.privileged.core.execution.authorization
+package com.now.bar.recorder.framework.privileged.core.execution.authorization
 
 import android.content.pm.PackageManager
-import com.island.recorder.BuildConfig
+import com.now.bar.recorder.BuildConfig
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.catch

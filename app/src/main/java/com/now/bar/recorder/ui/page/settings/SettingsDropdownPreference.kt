@@ -1,10 +1,10 @@
-package com.island.recorder.ui.page.settings
+package com.now.bar.recorder.ui.page.settings
 
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.island.recorder.ui.theme.IslandTheme
+import com.now.bar.recorder.ui.theme.IslandTheme
 import top.yukonga.miuix.kmp.basic.DropdownItem
 import top.yukonga.miuix.kmp.blur.Backdrop
 import top.yukonga.miuix.kmp.glass.GlassDropdownPreference

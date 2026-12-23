@@ -1,4 +1,4 @@
-package com.island.recorder.core.reflection
+package com.now.bar.recorder.core.reflection
 
 import timber.log.Timber
 import java.lang.reflect.Constructor

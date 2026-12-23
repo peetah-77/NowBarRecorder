@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged
+package com.now.bar.recorder.framework.privileged
 
 enum class Authorizer {
     Root,

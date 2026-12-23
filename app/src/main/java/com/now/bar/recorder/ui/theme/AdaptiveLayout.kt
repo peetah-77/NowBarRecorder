@@ -1,4 +1,4 @@
-package com.island.recorder.ui.theme
+package com.now.bar.recorder.ui.theme
 
 import android.content.Context
 import android.content.res.Configuration

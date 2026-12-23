@@ -1,7 +1,7 @@
-package com.island.recorder.domain.settings.model
+package com.now.bar.recorder.domain.settings.model
 
-import com.island.recorder.domain.recording.model.RecordingSettings
-import com.island.recorder.framework.privileged.Authorizer
+import com.now.bar.recorder.domain.recording.model.RecordingSettings
+import com.now.bar.recorder.framework.privileged.Authorizer
 
 data class AppPreferences(
     val recordingSettings: RecordingSettings = RecordingSettings(),

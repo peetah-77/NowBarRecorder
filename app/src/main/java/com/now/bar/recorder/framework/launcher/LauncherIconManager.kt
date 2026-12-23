@@ -1,4 +1,4 @@
-package com.island.recorder.framework.launcher
+package com.now.bar.recorder.framework.launcher
 
 import android.content.ComponentName
 import android.content.Context
@@ -20,6 +20,6 @@ class LauncherIconManager(private val context: Context) {
 
     private companion object {
         private const val LAUNCHER_ALIAS =
-            "com.island.recorder.ui.activity.LauncherAlias"
+            "com.now.bar.recorder.ui.activity.LauncherAlias"
     }
 }

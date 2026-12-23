@@ -1,7 +1,7 @@
-package com.island.recorder.domain.settings.repository
+package com.now.bar.recorder.domain.settings.repository
 
-import com.island.recorder.domain.recording.model.RecordingSettings
-import com.island.recorder.domain.settings.model.AppPreferences
+import com.now.bar.recorder.domain.recording.model.RecordingSettings
+import com.now.bar.recorder.domain.settings.model.AppPreferences
 import kotlinx.coroutines.flow.Flow
 
 enum class StringSetting {

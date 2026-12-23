@@ -1,4 +1,4 @@
-package com.island.recorder.ui.activity
+package com.now.bar.recorder.ui.activity
 
 import android.os.Bundle
 import android.os.SystemProperties
@@ -14,15 +14,15 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.island.recorder.domain.device.model.PermissionType
-import com.island.recorder.domain.device.provider.PermissionChecker
-import com.island.recorder.domain.settings.model.AppPreferences
-import com.island.recorder.domain.settings.repository.AppSettingsRepository
-import com.island.recorder.ui.common.permission.PermissionRequester
-import com.island.recorder.ui.page.settings.SettingsPage
-import com.island.recorder.ui.theme.IslandRecorderTheme
-import com.island.recorder.ui.theme.LocalWindowLayoutInfo
-import com.island.recorder.ui.theme.rememberWindowLayoutInfo
+import com.now.bar.recorder.domain.device.model.PermissionType
+import com.now.bar.recorder.domain.device.provider.PermissionChecker
+import com.now.bar.recorder.domain.settings.model.AppPreferences
+import com.now.bar.recorder.domain.settings.repository.AppSettingsRepository
+import com.now.bar.recorder.ui.common.permission.PermissionRequester
+import com.now.bar.recorder.ui.page.settings.SettingsPage
+import com.now.bar.recorder.ui.theme.IslandRecorderTheme
+import com.now.bar.recorder.ui.theme.LocalWindowLayoutInfo
+import com.now.bar.recorder.ui.theme.rememberWindowLayoutInfo
 import org.koin.android.ext.android.inject
 import org.koin.core.component.KoinComponent
 import top.yukonga.miuix.kmp.theme.MiuixTheme

@@ -3,5 +3,5 @@ plugins {
 }
 
 android {
-    namespace = "com.island.recorder.hiddenapi"
+    namespace = "com.now.bar.recorder.hiddenapi"
 }

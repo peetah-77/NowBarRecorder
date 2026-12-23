@@ -1,10 +1,10 @@
-package com.island.recorder.ui.common.permission
+package com.now.bar.recorder.ui.common.permission
 
 import android.Manifest
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
-import com.island.recorder.domain.device.model.PermissionType
-import com.island.recorder.domain.device.provider.PermissionChecker
+import com.now.bar.recorder.domain.device.model.PermissionType
+import com.now.bar.recorder.domain.device.provider.PermissionChecker
 import timber.log.Timber
 
 class PermissionRequester(

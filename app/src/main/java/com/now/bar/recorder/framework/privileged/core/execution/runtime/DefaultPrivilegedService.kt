@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.execution.runtime
+package com.now.bar.recorder.framework.privileged.core.execution.runtime
 
 import android.annotation.SuppressLint
 import android.content.AttributionSource
@@ -9,9 +9,9 @@ import android.os.IBinder
 import android.provider.Settings
 import android.view.IWindowManager
 import com.android.internal.app.IAppOpsService
-import com.island.recorder.core.reflection.ReflectionProvider
-import com.island.recorder.core.reflection.invoke
-import com.island.recorder.core.reflection.invokeStatic
+import com.now.bar.recorder.core.reflection.ReflectionProvider
+import com.now.bar.recorder.core.reflection.invoke
+import com.now.bar.recorder.core.reflection.invokeStatic
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
 import timber.log.Timber

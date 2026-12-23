@@ -1,4 +1,4 @@
-package com.island.recorder.core.audio
+package com.now.bar.recorder.core.audio
 
 import android.Manifest
 import android.media.AudioAttributes
@@ -8,7 +8,7 @@ import android.media.AudioRecord
 import android.media.MediaRecorder
 import android.media.projection.MediaProjection
 import androidx.annotation.RequiresPermission
-import com.island.recorder.domain.recording.model.AudioSource
+import com.now.bar.recorder.domain.recording.model.AudioSource
 import timber.log.Timber
 
 /**

@@ -1,10 +1,10 @@
-package com.island.recorder.ui.page.settings
+package com.now.bar.recorder.ui.page.settings
 
-import com.island.recorder.domain.recording.model.RecordingSettings
-import com.island.recorder.framework.privileged.Authorizer
-import com.island.recorder.framework.privileged.DeviceCapability
-import com.island.recorder.framework.privileged.RootMode
-import com.island.recorder.framework.privileged.ShizukuMode
+import com.now.bar.recorder.domain.recording.model.RecordingSettings
+import com.now.bar.recorder.framework.privileged.Authorizer
+import com.now.bar.recorder.framework.privileged.DeviceCapability
+import com.now.bar.recorder.framework.privileged.RootMode
+import com.now.bar.recorder.framework.privileged.ShizukuMode
 
 data class SettingsState(
     val currentSettings: RecordingSettings = RecordingSettings(),

@@ -1,15 +1,15 @@
-package com.island.recorder.framework.service
+package com.now.bar.recorder.framework.service
 
 import android.app.PendingIntent
 import android.content.Intent
 import android.graphics.drawable.Icon
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
-import com.island.recorder.R
-import com.island.recorder.domain.recording.model.RecordingState
-import com.island.recorder.domain.recording.model.TileStyle
-import com.island.recorder.domain.settings.repository.AppSettingsRepository
-import com.island.recorder.ui.activity.RecordingShortcutActivity
+import com.now.bar.recorder.R
+import com.now.bar.recorder.domain.recording.model.RecordingState
+import com.now.bar.recorder.domain.recording.model.TileStyle
+import com.now.bar.recorder.domain.settings.repository.AppSettingsRepository
+import com.now.bar.recorder.ui.activity.RecordingShortcutActivity
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

@@ -1,4 +1,4 @@
-package com.island.recorder.core.reflection
+package com.now.bar.recorder.core.reflection
 
 /**
  * Extensions for ReflectionProvider

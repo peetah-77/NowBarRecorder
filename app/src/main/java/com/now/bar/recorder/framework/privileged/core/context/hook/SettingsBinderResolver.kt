@@ -1,10 +1,10 @@
-package com.island.recorder.framework.privileged.core.context.hook
+package com.now.bar.recorder.framework.privileged.core.context.hook
 
 import android.os.IBinder
 import android.provider.Settings
-import com.island.recorder.core.reflection.ReflectionProvider
-import com.island.recorder.core.reflection.getStaticValue
-import com.island.recorder.core.reflection.getValue
+import com.now.bar.recorder.core.reflection.ReflectionProvider
+import com.now.bar.recorder.core.reflection.getStaticValue
+import com.now.bar.recorder.core.reflection.getValue
 import java.lang.reflect.Field
 
 data class SettingsReflectionInfo(

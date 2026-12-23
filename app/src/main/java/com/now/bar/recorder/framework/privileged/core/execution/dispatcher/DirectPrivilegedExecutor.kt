@@ -1,13 +1,13 @@
-package com.island.recorder.framework.privileged.core.execution.dispatcher
+package com.now.bar.recorder.framework.privileged.core.execution.dispatcher
 
-import com.island.recorder.framework.privileged.Authorizer
-import com.island.recorder.framework.privileged.core.execution.runtime.DefaultPrivilegedService
-import com.island.recorder.framework.privileged.core.execution.runtime.PrivilegedOperations
-import com.island.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.RecyclerManager
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.PROCESS_HOOK_RECYCLER_MANAGER_QUALIFIER
-import com.island.recorder.framework.privileged.core.infrastructure.recycler.ProcessHookRecycler
-import com.island.recorder.framework.privileged.core.infrastructure.recycler.ShizukuHookRecycler
+import com.now.bar.recorder.framework.privileged.Authorizer
+import com.now.bar.recorder.framework.privileged.core.execution.runtime.DefaultPrivilegedService
+import com.now.bar.recorder.framework.privileged.core.execution.runtime.PrivilegedOperations
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.RecyclerManager
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.PROCESS_HOOK_RECYCLER_MANAGER_QUALIFIER
+import com.now.bar.recorder.framework.privileged.core.infrastructure.recycler.ProcessHookRecycler
+import com.now.bar.recorder.framework.privileged.core.infrastructure.recycler.ShizukuHookRecycler
 import org.koin.core.context.GlobalContext
 import org.koin.core.qualifier.named
 import timber.log.Timber

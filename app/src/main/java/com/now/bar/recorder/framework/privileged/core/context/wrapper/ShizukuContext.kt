@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.context.wrapper
+package com.now.bar.recorder.framework.privileged.core.context.wrapper
 
 import android.content.AttributionSource
 import android.content.Context

@@ -1,9 +1,9 @@
-package com.island.recorder
+package com.now.bar.recorder
 
 import android.app.Application
-import com.island.recorder.di.coreModule
-import com.island.recorder.di.settingsModule
-import com.island.recorder.di.viewModelModule
+import com.now.bar.recorder.di.coreModule
+import com.now.bar.recorder.di.settingsModule
+import com.now.bar.recorder.di.viewModelModule
 import org.koin.android.ext.koin.androidContext
 import org.koin.android.ext.koin.androidLogger
 import org.koin.core.context.startKoin

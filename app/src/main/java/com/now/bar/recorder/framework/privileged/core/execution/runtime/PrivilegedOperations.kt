@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.execution.runtime
+package com.now.bar.recorder.framework.privileged.core.execution.runtime
 
 interface PrivilegedOperations {
     fun setPackageNetworkingEnabled(uid: Int, enabled: Boolean): Boolean

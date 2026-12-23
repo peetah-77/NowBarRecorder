@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.context.hook
+package com.now.bar.recorder.framework.privileged.core.context.hook
 
 import android.annotation.SuppressLint
 import android.app.ActivityManager
@@ -7,9 +7,9 @@ import android.content.Context
 import android.net.IConnectivityManager
 import android.os.IBinder
 import android.view.IWindowManager
-import com.island.recorder.core.reflection.ReflectionProvider
-import com.island.recorder.core.reflection.getStaticValue
-import com.island.recorder.core.reflection.getValue
+import com.now.bar.recorder.core.reflection.ReflectionProvider
+import com.now.bar.recorder.core.reflection.getStaticValue
+import com.now.bar.recorder.core.reflection.getValue
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.inject
 import rikka.shizuku.ShizukuBinderWrapper

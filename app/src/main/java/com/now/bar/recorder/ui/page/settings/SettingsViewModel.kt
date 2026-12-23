@@ -1,11 +1,11 @@
-package com.island.recorder.ui.page.settings
+package com.now.bar.recorder.ui.page.settings
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.island.recorder.domain.settings.repository.AppSettingsRepository
-import com.island.recorder.domain.settings.repository.BooleanSetting
-import com.island.recorder.framework.privileged.provider.DeviceCapabilityProvider
-import com.island.recorder.framework.privileged.provider.PrivilegedOperationProvider
+import com.now.bar.recorder.domain.settings.repository.AppSettingsRepository
+import com.now.bar.recorder.domain.settings.repository.BooleanSetting
+import com.now.bar.recorder.framework.privileged.provider.DeviceCapabilityProvider
+import com.now.bar.recorder.framework.privileged.provider.PrivilegedOperationProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow

@@ -1,7 +1,7 @@
-package com.island.recorder.framework.privileged.core.infrastructure.recycler
+package com.now.bar.recorder.framework.privileged.core.infrastructure.recycler
 
-import com.island.recorder.framework.privileged.core.execution.authorization.requireShizukuPermissionGranted
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.Recycler
+import com.now.bar.recorder.framework.privileged.core.execution.authorization.requireShizukuPermissionGranted
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.Recycler
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
 import rikka.shizuku.Shizuku

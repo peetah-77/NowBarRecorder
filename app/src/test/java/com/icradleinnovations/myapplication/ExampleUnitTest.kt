@@ -1,4 +1,4 @@
-package com.island.recorder.ui
+package com.now.bar.recorder.ui
 
 import org.junit.Test
 

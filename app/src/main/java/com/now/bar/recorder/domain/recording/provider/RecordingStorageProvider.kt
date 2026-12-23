@@ -1,6 +1,6 @@
-package com.island.recorder.domain.recording.provider
+package com.now.bar.recorder.domain.recording.provider
 
-import com.island.recorder.domain.recording.model.RecordingOutput
+import com.now.bar.recorder.domain.recording.model.RecordingOutput
 
 interface RecordingStorageProvider {
     suspend fun createRecordingOutput(): RecordingOutput

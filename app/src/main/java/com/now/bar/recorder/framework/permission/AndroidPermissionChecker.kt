@@ -1,11 +1,11 @@
-package com.island.recorder.framework.permission
+package com.now.bar.recorder.framework.permission
 
 import android.Manifest
 import android.content.Context
 import android.content.pm.PackageManager
 import androidx.core.content.ContextCompat
-import com.island.recorder.domain.device.model.PermissionType
-import com.island.recorder.domain.device.provider.PermissionChecker
+import com.now.bar.recorder.domain.device.model.PermissionType
+import com.now.bar.recorder.domain.device.provider.PermissionChecker
 
 class AndroidPermissionChecker(
     private val context: Context

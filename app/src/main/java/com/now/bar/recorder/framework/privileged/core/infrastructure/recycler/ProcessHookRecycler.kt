@@ -1,11 +1,11 @@
-package com.island.recorder.framework.privileged.core.infrastructure.recycler
+package com.now.bar.recorder.framework.privileged.core.infrastructure.recycler
 
 import android.content.Context
 import android.os.IBinder
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.Recyclable
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.Recycler
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.RecyclerManager
-import com.island.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.Recyclable
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.Recycler
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.RecyclerManager
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
 import com.rosan.app_process.AppProcess
 import java.io.Closeable
 

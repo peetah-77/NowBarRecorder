@@ -1,4 +1,4 @@
-package com.island.recorder.framework.privileged.core.infrastructure.process
+package com.now.bar.recorder.framework.privileged.core.infrastructure.process
 
 sealed interface AppProcessTerminal {
     data object Root : AppProcessTerminal

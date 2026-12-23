@@ -1,4 +1,4 @@
-package com.island.recorder.framework.notification
+package com.now.bar.recorder.framework.notification
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -13,10 +13,10 @@ import android.os.Bundle
 import android.os.SystemClock
 import androidx.core.app.NotificationCompat
 import androidx.core.graphics.createBitmap
-import com.island.recorder.R
-import com.island.recorder.domain.recording.model.TileStyle
-import com.island.recorder.framework.privileged.provider.PrivilegedOperationProvider
-import com.island.recorder.framework.service.RecorderService
+import com.now.bar.recorder.R
+import com.now.bar.recorder.domain.recording.model.TileStyle
+import com.now.bar.recorder.framework.privileged.provider.PrivilegedOperationProvider
+import com.now.bar.recorder.framework.service.RecorderService
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

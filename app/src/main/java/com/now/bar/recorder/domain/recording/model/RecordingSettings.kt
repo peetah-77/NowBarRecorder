@@ -1,8 +1,8 @@
-package com.island.recorder.domain.recording.model
+package com.now.bar.recorder.domain.recording.model
 
 import android.os.Parcelable
 import androidx.annotation.StringRes
-import com.island.recorder.R
+import com.now.bar.recorder.R
 import kotlinx.parcelize.Parcelize
 
 /**

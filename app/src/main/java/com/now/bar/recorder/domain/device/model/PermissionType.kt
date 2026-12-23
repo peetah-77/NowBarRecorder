@@ -1,4 +1,4 @@
-package com.island.recorder.domain.device.model
+package com.now.bar.recorder.domain.device.model
 
 enum class PermissionType {
     RecordAudio,

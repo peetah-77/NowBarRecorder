@@ -1,7 +1,7 @@
-package com.island.recorder.framework.privileged.core.infrastructure.lifecycle
+package com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle
 
-import com.island.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
-import com.island.recorder.framework.privileged.core.infrastructure.recycler.ProcessHookRecycler
+import com.now.bar.recorder.framework.privileged.core.infrastructure.process.AppProcessTerminal
+import com.now.bar.recorder.framework.privileged.core.infrastructure.recycler.ProcessHookRecycler
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import timber.log.Timber

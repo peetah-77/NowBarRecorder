@@ -1,4 +1,4 @@
-package com.island.recorder.domain.recording.model
+package com.now.bar.recorder.domain.recording.model
 
 import android.net.Uri
 import android.os.ParcelFileDescriptor

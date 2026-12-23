@@ -1,4 +1,4 @@
-package com.island.recorder.framework.service
+package com.now.bar.recorder.framework.service
 
 import android.Manifest
 import android.app.Service
@@ -16,23 +16,23 @@ import android.os.IBinder
 import android.os.SystemClock
 import android.service.quicksettings.TileService
 import android.view.Display
-import com.island.recorder.R
-import com.island.recorder.core.audio.AudioRecorder
-import com.island.recorder.core.codec.AudioEncoder
-import com.island.recorder.core.codec.MediaMuxerWrapper
-import com.island.recorder.core.codec.VideoEncoder
-import com.island.recorder.core.projection.ScreenCaptureManager
-import com.island.recorder.domain.recording.model.AudioSource
-import com.island.recorder.domain.recording.model.RecordingOutput
-import com.island.recorder.domain.recording.model.RecordingSettings
-import com.island.recorder.domain.recording.model.RecordingState
-import com.island.recorder.domain.recording.model.ScreenOrientation
-import com.island.recorder.domain.recording.model.TileStyle
-import com.island.recorder.domain.recording.provider.RecordingStorageProvider
-import com.island.recorder.framework.notification.RecordingNotificationManager
-import com.island.recorder.framework.notification.RecordingSavedNotificationManager
-import com.island.recorder.framework.privileged.core.infrastructure.lifecycle.RecordingRootProcessSession
-import com.island.recorder.framework.privileged.provider.PrivilegedOperationProvider
+import com.now.bar.recorder.R
+import com.now.bar.recorder.core.audio.AudioRecorder
+import com.now.bar.recorder.core.codec.AudioEncoder
+import com.now.bar.recorder.core.codec.MediaMuxerWrapper
+import com.now.bar.recorder.core.codec.VideoEncoder
+import com.now.bar.recorder.core.projection.ScreenCaptureManager
+import com.now.bar.recorder.domain.recording.model.AudioSource
+import com.now.bar.recorder.domain.recording.model.RecordingOutput
+import com.now.bar.recorder.domain.recording.model.RecordingSettings
+import com.now.bar.recorder.domain.recording.model.RecordingState
+import com.now.bar.recorder.domain.recording.model.ScreenOrientation
+import com.now.bar.recorder.domain.recording.model.TileStyle
+import com.now.bar.recorder.domain.recording.provider.RecordingStorageProvider
+import com.now.bar.recorder.framework.notification.RecordingNotificationManager
+import com.now.bar.recorder.framework.notification.RecordingSavedNotificationManager
+import com.now.bar.recorder.framework.privileged.core.infrastructure.lifecycle.RecordingRootProcessSession
+import com.now.bar.recorder.framework.privileged.provider.PrivilegedOperationProvider
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -121,10 +121,10 @@ class RecorderService : Service() {
     }
 
     companion object {
-        const val ACTION_START_RECORDING = "com.island.recorder.START_RECORDING"
-        const val ACTION_STOP_RECORDING = "com.island.recorder.STOP_RECORDING"
-        const val ACTION_PAUSE_RECORDING = "com.island.recorder.PAUSE_RECORDING"
-        const val ACTION_RESUME_RECORDING = "com.island.recorder.RESUME_RECORDING"
+        const val ACTION_START_RECORDING = "com.now.bar.recorder.START_RECORDING"
+        const val ACTION_STOP_RECORDING = "com.now.bar.recorder.STOP_RECORDING"
+        const val ACTION_PAUSE_RECORDING = "com.now.bar.recorder.PAUSE_RECORDING"
+        const val ACTION_RESUME_RECORDING = "com.now.bar.recorder.RESUME_RECORDING"
 
         const val EXTRA_RESULT_CODE = "result_code"
         const val EXTRA_RESULT_DATA = "result_data"
@@ -247,9 +247,6 @@ class RecorderService : Service() {
                     foregroundServiceType =
                         foregroundServiceType or ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE
                 }
-                recordingNotificationManager.runWithSuperIslandBypass(
-                    bypass = settings.bypassFocusIsland
-                ) {
                     withContext(Dispatchers.Main) {
                         countdownDeadline = if (startWithCountdown) {
                             SystemClock.elapsedRealtime() + START_COUNTDOWN_MS
@@ -273,7 +270,6 @@ class RecorderService : Service() {
                             foregroundServiceType
                         )
                     }
-                }
                 logStartupStep("startForeground completed")
 
                 // Preserve legacy startup order. HyperOS 4 checks its AppOp before starting projection.

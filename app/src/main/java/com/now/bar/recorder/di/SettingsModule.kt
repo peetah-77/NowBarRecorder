@@ -1,12 +1,12 @@
-package com.island.recorder.di
+package com.now.bar.recorder.di
 
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStoreFile
-import com.island.recorder.data.settings.local.datastore.AppDataStore
-import com.island.recorder.data.settings.repository.AppSettingsRepositoryImpl
-import com.island.recorder.domain.settings.repository.AppSettingsRepository
+import com.now.bar.recorder.data.settings.local.datastore.AppDataStore
+import com.now.bar.recorder.data.settings.repository.AppSettingsRepositoryImpl
+import com.now.bar.recorder.domain.settings.repository.AppSettingsRepository
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
