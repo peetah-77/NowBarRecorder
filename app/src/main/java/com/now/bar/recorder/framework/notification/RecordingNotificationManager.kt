@@ -230,6 +230,7 @@ class RecordingNotificationManager(
 
 
 
+    }
     private fun createActions(payload: RecordingNotificationPayload): RecordingNotificationActions {
         val pauseResumeAction = if (payload.isPaused) {
             RecorderService.ACTION_RESUME_RECORDING
