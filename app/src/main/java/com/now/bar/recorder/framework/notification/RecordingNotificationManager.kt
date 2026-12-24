@@ -208,20 +208,26 @@ class RecordingNotificationManager(
         }
         builder.addAction(R.drawable.ic_stop, actions.stopTitle, actions.stop)
 
-        return builder.build().apply {
+               return builder.build().apply {
             // Android 16/17 promoted ongoing Live Update request
             extras.putBoolean("android.requestPromotedOngoing", true)
+            extras.putBoolean("android.showChronometer", !payload.isPaused)
+            extras.putBoolean("android.chronometerCountDown", payload.isCountingDown)
 
             // Samsung One UI Now Bar (OngoingActivity) extras
             extras.putInt("android.ongoingActivityNoti.style", 1)
             extras.putString("android.ongoingActivityNoti.primaryInfo", payload.title)
             extras.putString(
                 "android.ongoingActivityNoti.secondaryInfo",
-                if (payload.isPaused) "Paused" else if (payload.isCountingDown) "Starting…" else "Recording"
+                when {
+                    payload.isPaused -> "Paused"
+                    payload.isCountingDown -> "Starting…"
+                    else -> "Recording"
+                }
             )
             extras.putInt("android.ongoingActivityNoti.actionType", 1)
         }
-    }
+
 
 
     private fun createActions(payload: RecordingNotificationPayload): RecordingNotificationActions {
