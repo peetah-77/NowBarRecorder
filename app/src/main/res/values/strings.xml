@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">Island Recorder</string>
+    <string name="app_name" translatable="false">Now Bar Recorder</string>
 
     <!-- Quick Tile -->
     <string name="quick_tile_label">Screen Record</string>

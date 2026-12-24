@@ -174,7 +174,7 @@ class RecordingNotificationManager(
         val channel = NotificationChannel(
             CHANNEL_ID,
             context.getString(R.string.notification_channel_name),
-            NotificationManager.IMPORTANCE_LOW
+            NotificationManager.IMPORTANCE_DEFAULT
         ).apply {
             description = context.getString(R.string.notification_channel_desc)
             setShowBadge(false)
@@ -195,7 +195,7 @@ class RecordingNotificationManager(
             .setShowWhen(true)
             .setUsesChronometer(!payload.isPaused)
             .setChronometerCountDown(payload.isCountingDown)
-            .setPriority(NotificationCompat.PRIORITY_LOW)
+                        .setPriority(NotificationCompat.PRIORITY_DEFAULT)
             .setCategory(NotificationCompat.CATEGORY_SERVICE)
         if (payload.isCountingDown) {
             builder.setForegroundServiceBehavior(NotificationCompat.FOREGROUND_SERVICE_IMMEDIATE)
@@ -209,9 +209,20 @@ class RecordingNotificationManager(
         builder.addAction(R.drawable.ic_stop, actions.stopTitle, actions.stop)
 
         return builder.build().apply {
-            extras.putAll(buildSuperIslandExtras(payload, actions))
+            // Android 16/17 promoted ongoing Live Update request
+            extras.putBoolean("android.requestPromotedOngoing", true)
+
+            // Samsung One UI Now Bar (OngoingActivity) extras
+            extras.putInt("android.ongoingActivityNoti.style", 1)
+            extras.putString("android.ongoingActivityNoti.primaryInfo", payload.title)
+            extras.putString(
+                "android.ongoingActivityNoti.secondaryInfo",
+                if (payload.isPaused) "Paused" else if (payload.isCountingDown) "Starting…" else "Recording"
+            )
+            extras.putInt("android.ongoingActivityNoti.actionType", 1)
         }
     }
+
 
     private fun createActions(payload: RecordingNotificationPayload): RecordingNotificationActions {
         val pauseResumeAction = if (payload.isPaused) {
