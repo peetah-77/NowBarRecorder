@@ -442,53 +442,6 @@ fun SettingsPage(
                             }
                         }
                     )
-                    SwitchPreference(
-                        title = stringResource(R.string.bypass_screen_share_protection),
-                        summary = stringResource(
-                            when {
-                                !selectedAuthorizerAvailable -> R.string.permission_privilege
-                                uiState.usesPersistentScreenShareProtectionBypass ->
-                                    R.string.bypass_screen_share_protection_os4_summary
-                                else -> R.string.bypass_screen_share_protection_summary
-                            }
-                        ),
-                        checked = if (uiState.usesPersistentScreenShareProtectionBypass) {
-                            uiState.persistentScreenShareProtectionBypassed == true
-                        } else {
-                            currentSettings.bypassScreenShareProtection
-                        },
-                        enabled = selectedAuthorizerAvailable &&
-                            (!uiState.usesPersistentScreenShareProtectionBypass ||
-                                (uiState.persistentScreenShareProtectionBypassed != null &&
-                                    !uiState.screenShareProtectionUpdating)),
-                        onCheckedChange = viewModel::setScreenShareProtectionBypassed
-                    )
-                    SwitchPreference(
-                        title = stringResource(R.string.bypass_focus_island),
-                        summary = stringResource(
-                            if (selectedAuthorizerAvailable) {
-                                R.string.bypass_focus_island_summary
-                            } else {
-                                R.string.permission_privilege
-                            }
-                        ),
-                        checked = currentSettings.bypassFocusIsland,
-                        enabled = selectedAuthorizerAvailable,
-                        onCheckedChange = {
-                            if (
-                                it && selectedAuthorizer == Authorizer.Shizuku &&
-                                capability.shizukuMode == ShizukuMode.NotAuthorized
-                            ) {
-                                viewModel.requestShizukuPermission(1001)
-                            }
-                            scope.launch {
-                                appSettingsRepo.putBoolean(
-                                    BooleanSetting.BypassFocusIsland,
-                                    it
-                                )
-                            }
-                        }
-                    )
                     SettingsDropdownPreference(
                         useGlass = glassEnabled,
                         backdrop = backdrop,
@@ -540,39 +493,6 @@ fun SettingsPage(
                 }
             }
 
-            item { SmallTitle(text = stringResource(R.string.section_about)) }
-            item {
-                Card(
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp)
-                        .padding(bottom = 12.dp)
-                ) {
-                    ArrowPreference(
-                        title = stringResource(R.string.project_url),
-                        summary = stringResource(R.string.project_url_value),
-                        onClick = {
-                            context.startActivity(
-                                Intent(
-                                    Intent.ACTION_VIEW,
-                                    "https://github.com/wxxsfxyzm/IslandRecoder".toUri()
-                                )
-                            )
-                        }
-                    )
-                    ArrowPreference(
-                        title = stringResource(R.string.original_project),
-                        summary = stringResource(R.string.original_project_value),
-                        onClick = {
-                            context.startActivity(
-                                Intent(
-                                    Intent.ACTION_VIEW,
-                                    "https://github.com/Icradle-Innovations-Ltd/FluxRecorder".toUri()
-                                )
-                            )
-                        }
-                    )
-                }
-            }
 
             item {
                 Card(
